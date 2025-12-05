@@ -1,5 +1,5 @@
 {
-  "name": "@iplocate/mcp-server",
+  "name": "@iflow-mcp/mcp-server-iplocate",
   "version": "1.0.0",
   "description": "MCP server for IPLocate.io - IP address geolocation, network information, and threat detection",
   "main": "dist/index.js",
